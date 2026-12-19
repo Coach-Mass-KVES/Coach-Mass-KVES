@@ -1,0 +1,22 @@
+name: Problème avec cette adresse
+description: L'adresse ne s'ouvre pas, l'installation échoue ou le déménagement bloque
+title: "Adresse : "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Ne publie jamais de sauvegarde, de photo personnelle, de donnée de santé ni de mot de passe : cette page est publique."
+  - type: dropdown
+    id: sujet
+    attributes:
+      label: "Quel est le problème ?"
+      options: ["L'adresse ne s'ouvre pas", "L'installation échoue", "Le déménagement bloque", "La version affichée est ancienne", "Autre"]
+    validations: {required: true}
+  - type: textarea
+    id: quoi
+    attributes: {label: "Que s'est-il passé ?", description: "Ce que tu as fait, ce que tu attendais, ce que tu as vu."}
+    validations: {required: true}
+  - type: input
+    id: appareil
+    attributes: {label: "Appareil et navigateur", placeholder: "Par exemple : Android 14, Chrome"}
+    validations: {required: true}
