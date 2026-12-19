@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Bug, idée ou traduction de l'application
+    url: https://github.com/DarkAngelDaoud/Coach-Mass-KVES/issues/new/choose
+    about: Le code est dans le dépôt d'origine
+  - name: Question
+    url: https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/discussions
+    about: Demander de l'aide pour utiliser ou installer l'application

@@ -1,0 +1,25 @@
+# © KVES · contrôle chaque changement avant sa fusion
+name: Contrôle
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Présentation, liens et langues
+        run: node outils/controle-depot.mjs
+      - name: Préparation des notes de version
+        run: |
+          git clone --depth 1 https://github.com/DarkAngelDaoud/Coach-Mass-KVES.git source
+          (cd source && node outils/verifier.js)
+          node outils/notes.mjs source "" > notes.md
+          cat notes.md >> "$GITHUB_STEP_SUMMARY"

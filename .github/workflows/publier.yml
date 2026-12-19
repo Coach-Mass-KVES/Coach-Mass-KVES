@@ -1,0 +1,100 @@
+# © KVES · vérifie la signature du propriétaire, publie la copie, contrôle le site, puis crée la version
+name: Publier la copie signée
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publier.yml', 'outils/**']
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+env:
+  SITE: https://coach-mass-kves.github.io/Coach-Mass-KVES/
+  SOURCE: https://github.com/DarkAngelDaoud/Coach-Mass-KVES.git
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    outputs:
+      commit: ${{ steps.source.outputs.commit }}
+    steps:
+      - name: Copier le dépôt d'origine
+        id: source
+        run: |
+          git clone --depth 1 --branch main "$SOURCE" source
+          echo "commit=$(git -C source rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Vérifier la signature du propriétaire
+        working-directory: source
+        run: node outils/verifier.js
+      - name: Préparer le site
+        run: |
+          mkdir site
+          git -C source archive HEAD | tar -x -C site
+          rm -rf site/.github site/tests site/outils
+          touch site/.nojekyll
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: pages
+        uses: actions/deploy-pages@v5
+
+  controler:
+    name: Contrôler le site en ligne
+    needs: publier
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      COMMIT: ${{ needs.publier.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Comparer chaque fichier avec la liste signée
+        run: |
+          git clone "$SOURCE" source
+          git -C source checkout --quiet "$COMMIT"
+          node outils/controle-site.mjs "$SITE" source/SIGNATURE-KVES.txt
+
+  version:
+    name: Créer la version
+    needs: [publier, controler]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      COMMIT: ${{ needs.publier.outputs.commit }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Créer la version si elle est nouvelle
+        run: |
+          git clone "$SOURCE" source
+          git -C source checkout --quiet "$COMMIT"
+          (cd source && node outils/verifier.js)
+          version="$(node -p "JSON.parse(require('fs').readFileSync('source/version.json','utf8')).version")"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+$ ]]
+          if gh release view "V$version" >/dev/null 2>&1; then
+            echo "La version $version existe déjà"
+            exit 0
+          fi
+          avant="$(gh release list --limit 1 --json tagName --jq '.[0].tagName // ""')"
+          node outils/notes.mjs source "$avant" > notes.md
+          git -C source archive --format=zip --prefix="Coach-Mass-KVES-$version/" -o "../Coach-Mass-KVES-$version.zip" HEAD
+          gh release create "V$version" "Coach-Mass-KVES-$version.zip" source/SIGNATURE-KVES.txt source/SIGNATURE-KVES.sig \
+            --target "$GITHUB_SHA" --title "Version $version" --notes-file notes.md
