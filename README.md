@@ -10,8 +10,8 @@ Un coach de poche pour prendre du muscle et du poids à la maison, avec le seul 
 
 **[Ouvrir l'application](https://coach-mass-kves.github.io/Coach-Mass-KVES/)** · [Découvrir en images et en vidéo](https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/) · [Code source](https://github.com/DarkAngelDaoud/Coach-Mass-KVES) · [Wiki](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/wiki)
 
-> [!IMPORTANT]
-> Cette adresse est **en essai**. Si tu utilises déjà l'application, continue à saisir tes données à l'ancienne adresse jusqu'à ce que l'application te propose le déménagement.
+> [!NOTE]
+> Tu utilises l'application depuis longtemps ? Cette adresse remplace l'ancienne, `darkangeldaoud.github.io/Coach-Mass-KVES/`. Tes données ne suivent pas toutes seules : à l'ancienne adresse, ouvre **Plus > Réglages**, puis suis le **déménagement guidé**. N'efface rien avant d'avoir comparé les chiffres des deux côtés.
 
 <p align="center"><img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-aujourdhui.png" alt="Écran Aujourd'hui" width="23%"> <img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-exercices.png" alt="Exercices animés" width="23%"> <img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-seance.png" alt="Séance guidée" width="23%"> <img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-suivi.png" alt="Suivi du poids" width="23%"></p>
 <p align="center"><i>Captures réalisées avec des données de démonstration.</i></p>
@@ -24,6 +24,7 @@ Un coach de poche pour prendre du muscle et du poids à la maison, avec le seul 
 - [Pourquoi cette adresse ?](#pourquoi-cette-adresse-)
 - [Comment la copie est publiée](#comment-la-copie-est-publiée)
 - [Questions fréquentes](#questions-fréquentes)
+- [Les applications KVES](#les-applications-kves)
 - [Aide, sécurité et droits](#aide-sécurité-et-droits)
 
 ## En bref
@@ -42,7 +43,7 @@ Réservée aux adultes. L'application donne des repères généraux, pas un avis
 
 ## Installer
 
-1. Ouvre https://coach-mass-kves.github.io/Coach-Mass-KVES/ dans Chrome (Android, ordinateur) ou Safari (iPhone, iPad).
+1. [Ouvre l'application](https://coach-mass-kves.github.io/Coach-Mass-KVES/) dans Chrome (Android, ordinateur) ou Safari (iPhone, iPad).
 2. Choisis **Installer l'application** ou **Sur l'écran d'accueil**.
 3. Ouvre l'icône une première fois avec internet. Ensuite, tout fonctionne hors ligne.
 
@@ -51,11 +52,8 @@ Réservée aux adultes. L'application donne des repères généraux, pas un avis
 | Date | Étape |
 |---|---|
 | 21 novembre 2026 | Premiers fichiers dans le dépôt d'origine |
-| 19 décembre 2026 | Versions 21.2 (affichage) et 21.3 (déménagement guidé) préparées |
-| **19 décembre 2026** | **Ouverture de cette adresse séparée, en essai, avec la version 21.1** |
-| Ensuite, 1 | [Essai sur un vrai téléphone](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/issues/1) |
-| Ensuite, 2 | [Publication de la version 21.3 avec le déménagement guidé](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/issues/2) |
-| Ensuite, 3 | [Déménagement des données et des photos, puis contrôle](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/issues/3) |
+| 19 décembre 2026 | **Ouverture de cette adresse séparée**, avec la version 21.1 |
+| 19 décembre 2026 | Version 21.4 : déménagement guidé, thème clair par défaut, menu Plus refait |
 
 Toutes les versions, de la première à la dernière : [historique](HISTORIQUE.md) · [fichiers des versions publiées](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/releases)
 
@@ -81,6 +79,30 @@ Un navigateur range les données par adresse de site. Quand plusieurs applicatio
 **Que se passe-t-il si je vide les données du navigateur ?** Les données de l'application sont effacées. Il faut une sauvegarde pour les retrouver. Les photos s'exportent à part.
 
 **Où est le code ?** Dans le [dépôt d'origine](https://github.com/DarkAngelDaoud/Coach-Mass-KVES). Ce dépôt ne contient que la publication.
+
+## Les applications KVES
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/img/apercu.jpg" alt="Aperçu de Auto Manag KVES" width="100%"></a>
+      <p><b>Auto Manag KVES</b><br>Factures PDF, plafond et déclarations de l'auto-entrepreneur marocain.</p>
+      <p><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><b>▶ Ouvrir</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">Vitrine</a> · <a href="https://github.com/DarkAngelDaoud/Auto-Manag-KVES">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/img/apercu.jpg" alt="Aperçu de Coach-Mass KVES" width="100%"></a>
+      <p><b>Coach-Mass KVES</b><br>Séances guidées à la voix, repas et suivi, à la maison et sans matériel.</p>
+      <p><a href="https://coach-mass-kves.github.io/Coach-Mass-KVES/"><b>▶ Ouvrir</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">Vitrine</a> · <a href="https://github.com/DarkAngelDaoud/Coach-Mass-KVES">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/badgequest-offline/"><img src="https://darkangeldaoud.github.io/badgequest-offline/docs/apercu.jpg" alt="Aperçu de BadgeQuest Offline" width="100%"></a>
+      <p><b>BadgeQuest Offline</b><br>Quêtes, chrono et suivi pour gagner les badges GitHub honnêtement.</p>
+      <p><a href="https://darkangeldaoud.github.io/badgequest-offline/"><b>▶ Ouvrir</b></a> · <a href="https://github.com/DarkAngelDaoud/badgequest-offline">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">Toutes les présentations : <a href="https://github.com/DarkAngelDaoud">profil KVES Services &amp; Tech</a></p>
 
 ## Aide, sécurité et droits
 

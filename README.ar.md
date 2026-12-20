@@ -12,13 +12,13 @@
 
 **[افتح التطبيق](https://coach-mass-kves.github.io/Coach-Mass-KVES/)** · [اكتشفه بالصور والفيديو](https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/) · [الشيفرة المصدرية](https://github.com/DarkAngelDaoud/Coach-Mass-KVES) · [الدليل](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/wiki/Arabic)
 
-> [!IMPORTANT]
-> هذا العنوان **قيد التجربة** منذ 19 دجنبر 2026. إذا كنت تستعمل التطبيق من قبل، فواصل إدخال بياناتك في العنوان القديم إلى أن يقترح عليك التطبيق الانتقال.
+> [!NOTE]
+> هل تستعمل التطبيق منذ مدة؟ هذا العنوان يعوّض العنوان القديم <code dir="ltr">darkangeldaoud.github.io/Coach-Mass-KVES/</code>. بياناتك لا تنتقل وحدها: في العنوان القديم افتح شاشة الإعدادات، ثم اتبع **الانتقال الموجَّه**. لا تمسح أي شيء قبل مقارنة الأرقام في الجهتين.
 
 </div>
 
-<p align="center"><img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/docs/captures-ar.jpg" alt="شاشات Coach-Mass-KVES: الرئيسية، الفواتير، الآجال ومحاكي الضريبة" width="100%"></p>
-<p align="center"><i>لقطات ببيانات تجريبية.</i></p>
+<p align="center"><img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-aujourdhui.png" alt="شاشة اليوم" width="23%"> <img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-exercices.png" alt="تمارين متحركة" width="23%"> <img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-seance.png" alt="حصة موجَّهة" width="23%"> <img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-suivi.png" alt="متابعة الوزن" width="23%"></p>
+<p align="center"><i>لقطات بالفرنسية ببيانات تجريبية.</i></p>
 
 <div dir="rtl" lang="ar">
 
@@ -30,6 +30,7 @@
 - [لماذا هذا العنوان؟](#لماذا-هذا-العنوان)
 - [كيف تُنشر النسخة](#كيف-تُنشر-النسخة)
 - [أسئلة شائعة](#أسئلة-شائعة)
+- [تطبيقات KVES](#تطبيقات-kves)
 - [المساعدة والأمان والحقوق](#المساعدة-والأمان-والحقوق)
 
 ## باختصار
@@ -48,7 +49,7 @@
 
 ## التثبيت
 
-1. افتح https://coach-mass-kves.github.io/Coach-Mass-KVES/ في Chrome (أندرويد، الحاسوب) أو Safari (آيفون، آيباد).
+1. [افتح التطبيق](https://coach-mass-kves.github.io/Coach-Mass-KVES/) في Chrome (أندرويد، الحاسوب) أو Safari (آيفون، آيباد).
 2. اختر **تثبيت التطبيق** أو **إضافة إلى الشاشة الرئيسية**.
 3. افتح الأيقونة مرة واحدة مع الإنترنت. بعد ذلك يعمل كل شيء دون اتصال.
 
@@ -57,11 +58,8 @@
 | التاريخ | المرحلة |
 |---|---|
 | 21 نونبر 2026 | أول الملفات في المستودع الأصلي |
-| 19 دجنبر 2026 | إعداد الإصدارين 21.2 (العرض) و21.3 (انتقال موجَّه) |
-| **19 دجنبر 2026** | **فتح هذا العنوان المستقل، قيد التجربة، بالإصدار 21.1** |
-| لاحقا، 1 | [التجربة على هاتف حقيقي](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/issues/1) |
-| لاحقا، 2 | [نشر الإصدار 21.3 مع الانتقال الموجَّه](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/issues/2) |
-| لاحقا، 3 | [نقل البيانات والصور ثم التحقق منها](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/issues/3) |
+| 19 دجنبر 2026 | **فتح هذا العنوان المستقل** بالإصدار 21.1 |
+| 19 دجنبر 2026 | الإصدار 21.4: انتقال موجَّه، مظهر فاتح افتراضيا، قائمة المزيد بشكل جديد |
 
 كل الإصدارات من الأول إلى الأخير: [السجل بالفرنسية](HISTORIQUE.md) · [ملفات الإصدارات المنشورة](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/releases)
 
@@ -87,6 +85,30 @@
 **ماذا يحدث إذا مسحت بيانات المتصفح؟** تُحذف بيانات التطبيق. ولاسترجاعها تحتاج إلى نسخة احتياطية. تُصدَّر الصور على حدة.
 
 **أين الشيفرة المصدرية؟** في [المستودع الأصلي](https://github.com/DarkAngelDaoud/Coach-Mass-KVES). هذا المستودع مخصص للنشر فقط.
+
+## تطبيقات KVES
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/img/apercu.jpg" alt="معاينة Auto Manag KVES" width="100%"></a>
+      <p><b>Auto Manag KVES</b><br>فواتير PDF والسقف السنوي والإقرارات للمقاول الذاتي المغربي.</p>
+      <p><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><b>◀ افتح</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">صفحة التعريف</a> · <a href="https://github.com/DarkAngelDaoud/Auto-Manag-KVES">الشيفرة</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/img/apercu.jpg" alt="معاينة Coach-Mass KVES" width="100%"></a>
+      <p><b>Coach-Mass KVES</b><br>حصص موجَّهة بالصوت ووجبات ومتابعة، في المنزل وبدون معدات.</p>
+      <p><a href="https://coach-mass-kves.github.io/Coach-Mass-KVES/"><b>◀ افتح</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">صفحة التعريف</a> · <a href="https://github.com/DarkAngelDaoud/Coach-Mass-KVES">الشيفرة</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/badgequest-offline/"><img src="https://darkangeldaoud.github.io/badgequest-offline/docs/apercu.jpg" alt="معاينة BadgeQuest Offline" width="100%"></a>
+      <p><b>BadgeQuest Offline</b><br>مهام ومؤقّت ومتابعة لكسب شارات GitHub بنزاهة.</p>
+      <p><a href="https://darkangeldaoud.github.io/badgequest-offline/"><b>◀ افتح</b></a> · <a href="https://github.com/DarkAngelDaoud/badgequest-offline">الشيفرة</a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">كل المشاريع: <a href="https://github.com/DarkAngelDaoud">صفحة KVES Services &amp; Tech</a></p>
 
 ## المساعدة والأمان والحقوق
 

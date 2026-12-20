@@ -10,8 +10,8 @@ A pocket coach to gain muscle and weight at home, using only your body weight: v
 
 **[Open the app](https://coach-mass-kves.github.io/Coach-Mass-KVES/)** · [See it in pictures and video](https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/) · [Source code](https://github.com/DarkAngelDaoud/Coach-Mass-KVES) · [Wiki](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/wiki/English)
 
-> [!IMPORTANT]
-> This address has been **on trial**. If you already use the app, keep entering your data at the old address until the app offers you the move.
+> [!NOTE]
+> Have you used the app for a while? This address replaces the old one, `darkangeldaoud.github.io/Coach-Mass-KVES/`. Your data does not follow by itself: at the old address, open **More > Settings**, then follow the **guided move**. Do not erase anything until you have compared the figures on both sides.
 
 <p align="center"><img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-aujourdhui.png" alt="Today screen" width="23%"> <img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-exercices.png" alt="Animated exercises" width="23%"> <img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-seance.png" alt="Guided workout" width="23%"> <img src="https://coach-mass-kves.github.io/Coach-Mass-KVES/capture-suivi.png" alt="Weight tracking" width="23%"></p>
 <p align="center"><i>Screenshots taken with sample data, in French.</i></p>
@@ -24,6 +24,7 @@ A pocket coach to gain muscle and weight at home, using only your body weight: v
 - [Why this address?](#why-this-address)
 - [How the copy is published](#how-the-copy-is-published)
 - [Frequently asked questions](#frequently-asked-questions)
+- [KVES apps](#kves-apps)
 - [Help, security and rights](#help-security-and-rights)
 
 ## In short
@@ -42,7 +43,7 @@ For adults only. The app gives general guidance, not medical advice: ask a docto
 
 ## Install
 
-1. Open https://coach-mass-kves.github.io/Coach-Mass-KVES/ in Chrome (Android, computer) or Safari (iPhone, iPad).
+1. [Open the app](https://coach-mass-kves.github.io/Coach-Mass-KVES/) in Chrome (Android, computer) or Safari (iPhone, iPad).
 2. Choose **Install app** or **Add to Home Screen**.
 3. Open the icon once with internet. After that, everything works offline.
 
@@ -51,11 +52,8 @@ For adults only. The app gives general guidance, not medical advice: ask a docto
 | Date | Step |
 |---|---|
 | 21 November 2026 | First files in the original repository |
-| 19 December 2026 | Versions 21.2 (display) and 21.3 (guided move) prepared |
-| **19 December 2026** | **This separate address opens, on trial, with version 21.1** |
-| Next, 1 | [Test on a real phone](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/issues/1) |
-| Next, 2 | [Version 21.3 is published with the guided move](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/issues/2) |
-| Next, 3 | [Data and photos are moved, then checked](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/issues/3) |
+| 19 December 2026 | **This separate address opens**, with version 21.1 |
+| 19 December 2026 | Version 21.4: guided move, light theme by default, new More menu |
 
 Every version, from first to last: [history, in French](HISTORIQUE.md) · [published version files](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/releases)
 
@@ -81,6 +79,30 @@ A browser stores data by site address. When several apps share the same one, cle
 **What happens if I clear the browser data?** The app's data is erased. You need a backup to get it back. Photos are exported separately.
 
 **Where is the code?** In the [original repository](https://github.com/DarkAngelDaoud/Coach-Mass-KVES). This one only handles publication.
+
+## KVES apps
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/img/apercu.jpg" alt="Preview of Auto Manag KVES" width="100%"></a>
+      <p><b>Auto Manag KVES</b><br>PDF invoices, ceiling and declarations for Moroccan auto-entrepreneurs.</p>
+      <p><a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><b>▶ Open</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">Website</a> · <a href="https://github.com/DarkAngelDaoud/Auto-Manag-KVES">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/img/apercu.jpg" alt="Preview of Coach-Mass KVES" width="100%"></a>
+      <p><b>Coach-Mass KVES</b><br>Voice-guided workouts, meals and tracking, at home with no equipment.</p>
+      <p><a href="https://coach-mass-kves.github.io/Coach-Mass-KVES/"><b>▶ Open</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">Website</a> · <a href="https://github.com/DarkAngelDaoud/Coach-Mass-KVES">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://darkangeldaoud.github.io/badgequest-offline/"><img src="https://darkangeldaoud.github.io/badgequest-offline/docs/apercu.jpg" alt="Preview of BadgeQuest Offline" width="100%"></a>
+      <p><b>BadgeQuest Offline</b><br>Quests, timer and tracking to earn GitHub badges honestly.</p>
+      <p><a href="https://darkangeldaoud.github.io/badgequest-offline/"><b>▶ Open</b></a> · <a href="https://github.com/DarkAngelDaoud/badgequest-offline">Code</a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">All projects: <a href="https://github.com/DarkAngelDaoud">KVES Services &amp; Tech profile</a></p>
 
 ## Help, security and rights
 

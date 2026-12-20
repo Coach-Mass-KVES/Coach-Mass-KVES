@@ -120,3 +120,11 @@ Les versions de Coach-Mass-KVES, de la plus ancienne à la plus récente, d'apr�
 | 20.9 | Thème aligné sur Auto Manag KVES : fond clair uni, progression du poids en jauge |
 | 21.0 | Thème de fête temporaire sur tous les onglets (jusqu'au 10 janvier 2027) |
 | 21.1 | Données abîmées : message clair et reprise de la dernière copie lisible |
+
+## 19 décembre 2026
+
+| Version | Changement |
+|---|---|
+| 21.2 | Clair par défaut, navigation à gauche sur ordinateur, noms de fichiers en -O ou -M |
+| 21.3 | Déménagement guidé vers une adresse propre à l'application |
+| 21.4 | Menu Plus en rubriques, carte vitrine, navigation à droite sur ordinateur et toujours en bas sur mobile |
