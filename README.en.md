@@ -37,7 +37,7 @@ A pocket coach to gain muscle and weight at home, using only your body weight: v
 | Stay regular | Reminders, express workout, restart after a break |
 | Keep data private | AES-256 encryption, no account, nothing sent |
 
-Four languages: French, English, العربية and Darija.
+Three languages: French, English and Modern Standard Arabic.
 
 For adults only. The app gives general guidance, not medical advice: ask a doctor before you start.
 

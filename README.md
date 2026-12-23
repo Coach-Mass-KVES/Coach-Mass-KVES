@@ -37,7 +37,7 @@ Un coach de poche pour prendre du muscle et du poids à la maison, avec le seul 
 | Rester régulier | Rappels, séance express, reprise après une pause |
 | Garder ses données chez soi | Chiffrement AES-256, aucun compte, aucun envoi |
 
-Quatre langues : français, English, العربية et darija.
+Trois langues : français, anglais et arabe standard.
 
 Réservée aux adultes. L'application donne des repères généraux, pas un avis médical : demande l'avis d'un médecin avant de commencer.
 
