@@ -2,7 +2,7 @@
 
 # Coach-Mass-KVES
 
-A pocket coach to gain muscle and weight at home, using only your body weight: voice-guided workouts, meals and tracking, **offline**, **encrypted**, **free** and **with no account**.
+A pocket coach to gain muscle and weight at home, using only your body weight: voice-guided workouts, meals and tracking, **offline**, **encrypted**, **free during the launch** and **with no account**.
 
 **Home** · [Français](README.md) · English · [العربية](README.ar.md)
 
@@ -44,7 +44,7 @@ For adults only. The app gives general guidance, not medical advice: ask a docto
 ## Install
 
 1. [Open the app](https://coach-mass-kves.github.io/Coach-Mass-KVES/) in Chrome (Android, computer) or Safari (iPhone, iPad).
-2. Choose **Install app** or **Add to Home Screen**.
+2. Choose **Install and create shortcut** → **Install** (or **Install app** / **Add to Home Screen**, depending on your Chrome or Safari version).
 3. Open the icon once with internet. After that, everything works offline.
 
 ## Timeline
@@ -72,7 +72,7 @@ A browser stores data by site address. When several apps share the same one, cle
 
 ## Frequently asked questions
 
-**Is the app free?** Yes, with no ads and no account.
+**Is the app free?** Yes, during the launch. No ads and no account.
 
 **Is my data sent over the internet?** No. It stays encrypted on your device. Make regular backups.
 
@@ -107,8 +107,6 @@ A browser stores data by site address. When several apps share the same one, cle
 ## Help, security and rights
 
 - Email: [servicesettech@gmail.com](mailto:servicesettech@gmail.com)
-- WhatsApp: [+212 684 077 228](https://wa.me/212684077228)
-- Phone: [+212 684 077 228](tel:+212684077228)
 - [Guide in the wiki](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/wiki/English)
 - [Ask a question](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/discussions)
 - [Contribute or report a problem](CONTRIBUTING.md)
