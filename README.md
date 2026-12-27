@@ -2,7 +2,7 @@
 
 # Coach-Mass-KVES
 
-Un coach de poche pour prendre du muscle et du poids à la maison, avec le seul poids du corps : séances guidées à la voix, repas et suivi, **hors ligne**, **chiffré**, **gratuit** et **sans compte**.
+Un coach de poche pour prendre du muscle et du poids à la maison, avec le seul poids du corps : séances guidées à la voix, repas et suivi, **hors ligne**, **chiffré**, **gratuit pendant le lancement** et **sans compte**.
 
 **Accueil** · Français · [English](README.en.md) · [العربية](README.ar.md)
 
@@ -44,7 +44,7 @@ Réservée aux adultes. L'application donne des repères généraux, pas un avis
 ## Installer
 
 1. [Ouvre l'application](https://coach-mass-kves.github.io/Coach-Mass-KVES/) dans Chrome (Android, ordinateur) ou Safari (iPhone, iPad).
-2. Choisis **Installer l'application** ou **Sur l'écran d'accueil**.
+2. Choisis **Installer et créer un raccourci** → **Installer** (ou **Installer l'application** / **Sur l'écran d'accueil** selon ta version de Chrome ou Safari).
 3. Ouvre l'icône une première fois avec internet. Ensuite, tout fonctionne hors ligne.
 
 ## Chronologie
@@ -72,7 +72,7 @@ Un navigateur range les données par adresse de site. Quand plusieurs applicatio
 
 ## Questions fréquentes
 
-**L'application est-elle gratuite ?** Oui, sans publicité et sans compte.
+**L'application est-elle gratuite ?** Oui, pendant le lancement. Sans publicité et sans compte.
 
 **Mes données partent-elles sur internet ?** Non. Elles restent chiffrées sur ton appareil. Fais des sauvegardes régulières.
 
@@ -107,8 +107,6 @@ Un navigateur range les données par adresse de site. Quand plusieurs applicatio
 ## Aide, sécurité et droits
 
 - Adresse électronique : [servicesettech@gmail.com](mailto:servicesettech@gmail.com)
-- WhatsApp : [+212 684 077 228](https://wa.me/212684077228)
-- Téléphone : [+212 684 077 228](tel:+212684077228)
 - [Guides dans le wiki](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/wiki)
 - [Poser une question](https://github.com/Coach-Mass-KVES/Coach-Mass-KVES/discussions)
 - [Contribuer ou signaler un problème](CONTRIBUTING.md)
